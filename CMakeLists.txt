@@ -295,6 +295,7 @@ add_separated_framework(Foundation
     FAT
 	CURRENT_VERSION
 	SOURCES
+        NSCodexCompatibility.m
 		${foundation_sources}
 	VERSION ${FRAMEWORK_VERSION}
 	DEPENDENCIES
